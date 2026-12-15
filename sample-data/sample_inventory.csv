@@ -1,0 +1,21 @@
+SKU,Size,Quantity,Warehouse
+NK-AF1-WHT-10,10,75,Main Warehouse
+NK-AF1-WHT-10,9,40,Main Warehouse
+NK-AF1-WHT-10,11,30,East Hub
+NK-AM270-BLK-9,9,55,Main Warehouse
+NK-AM270-BLK-9,10,35,West Hub
+NK-RN5-GRY-8,8,80,Main Warehouse
+NK-RN5-GRY-8,9,60,East Hub
+NK-PG6-BLU-10,10,45,Main Warehouse
+NK-MD2-BLK-9,9,25,Main Warehouse
+NK-DRY-TST-M,M,100,Main Warehouse
+NK-DRY-TST-M,L,120,Main Warehouse
+NK-DRY-TST-M,XL,80,West Hub
+NK-ACG-JKT-L,L,20,Main Warehouse
+NK-ACG-JKT-L,XL,15,Main Warehouse
+NK-KD16-RED-10,10,40,Main Warehouse
+NK-JDN1-BLK-10,10,30,Main Warehouse
+NK-JDN1-BLK-10,11,20,East Hub
+NK-SB-DK-BRN-9,9,50,Main Warehouse
+NK-MB2-WHT-11,11,8,Main Warehouse
+NK-AV3-TRQ-7,7,35,West Hub
